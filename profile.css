@@ -30,3 +30,36 @@ main .section,.academic-section{padding-block:1.65rem}
 .degrees + .academic-section{padding-block-start:.75rem}
 .degrees > h2{margin-block-end:.4rem}
 .degrees .positions li{padding-block:.35rem;border-block-start:0}
+
+/* Compact navigation bar shared by all three languages. */
+.site-bar { background: #0050a0; color: white; }
+.site-bar .top {
+  min-height: 50px; padding-block: 0; border: 0;
+  flex-flow: row nowrap; align-items: center; justify-content: space-between;
+}
+.site-bar .site-title {
+  color: white; font: 500 1rem/1.25 var(--sans); text-decoration: none;
+}
+.site-title:hover { text-decoration: underline; }
+.site-bar .header-controls { gap: 0; }
+.site-bar .section-menu summary {
+  width: 42px; height: 26px; display: grid; place-items: center;
+  list-style: none; padding: 0; border: 0; color: white;
+}
+.site-bar summary::-webkit-details-marker { display: none; }
+.menu-lines, .menu-lines::before, .menu-lines::after {
+  display: block; width: 20px; height: 2px; background: currentColor;
+}
+.menu-lines { position: relative; }
+.menu-lines::before, .menu-lines::after { content: ""; position: absolute; left: 0; }
+.menu-lines::before { top: -6px; }
+.menu-lines::after { top: 6px; }
+.site-bar .languages { align-items: center; gap: 0; }
+.site-bar .languages a {
+  min-width: 24px; min-height: 24px; padding: 0; border: 0;
+  background: transparent; color: white; font-size: .72rem; line-height: 1;
+}
+.site-bar .languages a[aria-current="true"] { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.site-bar .language-dot { font-size: .66rem; opacity: .8; }
+.site-bar .section-menu nav { color: var(--ink); background: white; }
+.site-bar :is(.site-title, summary, .languages a):focus-visible { outline: 2px solid white; outline-offset: -2px; }
