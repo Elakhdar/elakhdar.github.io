@@ -12,7 +12,7 @@ main .section,.academic-section{padding-block:1.65rem}
 .profile-grid{padding-block:2rem;display:grid;grid-template-columns:minmax(0,1fr) 180px;align-items:center;gap:2.5rem}
 .profile-grid #name{font:500 1.8rem/1.22 var(--sans);letter-spacing:normal;max-width:none;margin:0 0 1rem}
 .profile-grid figure{margin:0}
-.profile-grid figure img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:1px solid #b4c1c3}
+.profile-grid figure img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border:1px solid #b4c1c3}
 .profile-data{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
 .profile-data dl,.profile-data dd{margin:0}
 .profile-data dt{font-size:.88rem;font-weight:700;color:var(--ink);line-height:1.35;margin:.7rem 0 .15rem}
