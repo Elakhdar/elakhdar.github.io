@@ -1,5 +1,14 @@
 :root{--ink:#203e46;--body:#29363a;--muted:#526467;--line:#d5dfe0;--sans:Arial,"Hiragino Kaku Gothic ProN",Meiryo,Tahoma,sans-serif;--serif:var(--sans)}
-body{font:1rem/1.65 var(--sans);background:white}
+body{font:1rem/1.65 var(--sans);background:#edf3f9}
+main#main{
+  width:min(1100px,calc(100% - clamp(12px,3vw,40px)));
+  margin-inline:auto;
+  min-height:calc(100vh - 50px);
+  background:white;
+  display:flow-root;
+}
+main#main .wrap{width:min(1000px,90vw)}
+@media print{body,main#main{background:white}main#main{width:100%;min-height:0}main#main .wrap{width:100%}}
 .wrap{width:min(1000px,90%)}
 .top{min-height:66px}
 .brand{font:600 1.1rem var(--sans)}
@@ -8,7 +17,7 @@ main .page-title,main .heading h1,main .heading h2,.academic-section>h2{font:500
 main .heading,.academic-section>h2{border-bottom:1px solid #91a7ad;padding-bottom:.55rem;margin-bottom:1.15rem}
 main .section,.academic-section{padding-block:1.65rem}
 .researchcols h3,.project-group h3,.positions h3{font:600 1.06rem/1.45 var(--sans);letter-spacing:normal}
-.profile-panel{background:#f2f6f6;border-bottom:1px solid var(--line)}
+.profile-panel{background:white;border-bottom:1px solid var(--line)}
 .profile-grid{padding-block:2rem;display:grid;grid-template-columns:minmax(0,1fr) 180px;align-items:center;gap:2.5rem}
 .profile-grid #name{font:500 1.8rem/1.22 var(--sans);letter-spacing:normal;max-width:none;margin:0 0 1rem}
 .profile-grid figure{margin:0}
