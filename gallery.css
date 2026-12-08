@@ -16,6 +16,13 @@
 }
 .lab-gallery img[src*="day-16"] { object-position: center 64%; }
 .lab-gallery figcaption { margin-block-start: .7rem; }
-.lab-gallery figcaption h2 { margin: 0 0 .2rem; font: 600 1.07rem/1.4 var(--sans); }
+.lab-gallery figcaption :is(h2,h3) { margin: 0 0 .2rem; font: 600 1.07rem/1.4 var(--sans); }
 .lab-gallery figcaption p { margin: 0; font-size: .95rem; line-height: 1.55; }
+.field-photos > h2 { font: 500 clamp(1.12rem, 2vw, 1.4rem)/1.4 var(--sans); border-bottom: 1px solid #91a7ad; padding-block: .8rem .5rem; margin: .6rem 0 1.15rem; }
+.lab-gallery figure:has(img[src*="hyperspectral"]) { grid-column: 1 / -1; }
+.lab-gallery img[src*="hyperspectral"] { width: auto; max-width: 100%; height: auto; max-height: 38rem; aspect-ratio: auto; }
+.lab-gallery figure:has(img[src*="hyperspectral"]) > a { width: fit-content; }
+@media(min-width:780px){
+  .lab-gallery figure:has(img[src*="hyperspectral"]) { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; }
+}
 .lab-gallery a:focus-visible { outline: 3px solid #0050a0; outline-offset: 3px; }
